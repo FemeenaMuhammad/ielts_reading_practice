@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Matching font used in IELTS */
+    background-color: #f2f2f2; /* Light gray background */
+    color: #333; /* Dark text for readability */
+    line-height: 1.6;
+}
+html, body {
+  height: 80%;
+  margin: 0;   /* Remove default margin */
+}
+header {
+    background-color: #f10e0e; /* IELTS blue color */
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+main {
+    padding: 20px;
+    height: 100%;
+}
+
+h2, h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    color: #555; /* Light gray text for intro */
+}
+
+.navigation {
+    margin: 40px 0;
+    text-align: center;
+    ;
+}
+
+.navigation ul {
+    list-style-type: none;
+    
+}
+
+.navigation ul li {
+    margin: 25px;
+    display: block;
+    
+
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    font-size: 1.3rem;
+    color:#f10e0e;; /* IELTS blue color */
+    padding: 12px 25px;
+    background-color: #ffffff;
+    border: 2px solid #f10e0e;;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.navigation ul li a:hover {
+    background-color: #f10e0e;;
+    color: #ffffff;
+}
+
+.timer {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#timer {
+    font-size: 2rem;
+    margin: 20px 0;
+    padding: 12px;
+    background-color: #ff5e5e; /* Red color to grab attention */
+    color: #fff;
+    width: 150px;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    color: #fff;
+    background-color: #f10e0e;;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color:#f10e0e;; /* Darker blue for hover effect */
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 10px 0;
+    background-color:#f10e0e;;
+    color: #fff;
+}

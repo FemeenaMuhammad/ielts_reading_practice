@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Reading Practice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <h1>IELTS Reading Practice</h1>
+        <p>Read the passage and answer the questions below.</p>
+
+        <div id="timer">00:00</div>
+    </header>
+
+    <main class="main-content">
+        <section class="reading-container">
+            <!-- Left side: Reading Passage -->
+            <div class="reading-passage">
+
+
+                <h2> The Secret Life of Honeybees</h2>
+                <p>Honeybees are social insects that live in colonies containing a queen, workers, and drones. The queen
+                    bee is the only reproductive female in the colony, laying up to 2,000 eggs per day during peak
+                    season. Worker bees, which are all female, perform a variety of tasks including foraging for nectar
+                    and pollen, caring for the brood, and defending the hive. Drones, the male bees, exist solely to
+                    mate with a queen.
+                </p>
+                <p>
+                    The foraging behaviour of honeybees is essential for pollination, which is a critical process in
+                    agriculture. Scientists estimate that honeybees are responsible for pollinating one-third of the
+                    food humans consume. Bees communicate with each other through a series of dances, the most famous
+                    being the “waggle dance,” which indicates the direction and distance of a food source.
+                </p>
+                <p>
+                    However, in recent years, bee populations have declined significantly due to factors such as
+                    pesticides, habitat loss, and diseases like colony collapse disorder (CCD). Beekeepers and
+                    researchers are now working together to develop strategies to protect and sustain bee populations
+                    worldwide.
+                </p>
+            </div>
+
+            <!-- Right side: Questions -->
+            <div class="questions-container">
+                <form id="quizForm" action="submit_page.php" method="POST">
+                    <h3> Questions 1–5: </h3>
+                    <h4>
+                        True / False / Not Given
+
+                    </h4>
+                    <div class="question" id="question1">
+
+                        <p>1. Only the queen bee is capable of laying eggs.
+                            <br>
+                            <input type="radio" value="True" name="q1" id="True">True
+                            <br>
+                            <input type="radio" value="False" name="q1" id="False">False
+                            <br>
+                            <input type="radio" value="Not Given" name="q1" id="NotGiven">Not Given
+                        </p>
+
+                    </div>
+                    <div class="question" id="question2">
+
+                        <p>2. Drones collect nectar and pollen.
+                            <br>
+                            <input type="radio" value="True" name="q2" id="True">True
+                            <br>
+                            <input type="radio" value="False" name="q2" id="False">False
+                            <br>
+                            <input type="radio" value="Not Given" name="q2" id="NotGiven">Not Given
+                        </p>
+
+                    </div>
+
+                    <div class="question" id="question3">
+
+                        <p>3. Honeybees pollinate about one-third of human food crops.
+                            <br>
+                            <input type="radio" value="True" name="q3" id="True">True
+                            <br>
+                            <input type="radio" value="False" name="q3" id="False">False
+                            <br>
+                            <input type="radio" value="Not Given" name="q3" id="NotGiven">Not Given
+                        </p>
+
+                    </div>
+
+                    <div class="question" id="question4">
+
+                        <p>4. The waggle dance shows bees where the hive is located.
+                            <br>
+                            <input type="radio" value="True" name="q4" id="True">True
+                            <br>
+                            <input type="radio" value="False" name="q4" id="False">False
+                            <br>
+                            <input type="radio" value="Not Given" name="q4" id="NotGiven">Not Given
+                        </p>
+
+                    </div>
+
+                    <div class="question" id="question5">
+
+                        <p>5. Researchers are not currently concerned about bee populations
+                            <br>
+                            <input type="radio" value="True" name="q5" id="True">True
+                            <br>
+                            <input type="radio" value="False" name="q5" id="False">False
+                            <br>
+                            <input type="radio" value="Not Given" name="q5" id="NotGiven">Not Given
+                        </p>
+
+                    </div>
+                    <h3>Questions 6–10:</h3>
+                    <h4>Fill in the blanks (NO MORE THAN TWO WORDS)</h4>
+                    <div class="question">
+
+                        <p>6. Worker bees also <input type="text" value="6" name="q6" size="15" id="t1"> the hive.</p>
+
+                    </div>
+
+                    <div class="question">
+                        <p>7. Male bees are called <input type="text" value="7" name="q7" size="15" id="t2">.</p>
+                    </div>
+                    <div class="question">
+                        <p>8. Decline in bee populations is partly due to <input type="text" value="8" name="q8"
+                                size="15" id="t3">.</p>
+
+                    </div>
+                    <div class="question">
+                        <p>9. The dance performed by bees to show food location is called the <input type="text"
+                                value="9" name="q9" size="15" id="t4"> dance.</p>
+                    </div>
+                    <div class="question">
+                        <p>
+                            10. CCD stands for colony collapse <input type="text" value="10" name="q10" size="15"
+                                id="t5">.
+                        </p>
+                    </div>
+
+
+                    <h3>Questions 11–12</h3>
+                    <h4>Choose the correct letter, A, B, or C.</h4>
+                    <div class="question" id="question11">
+                        <p>11. How many eggs can a queen lay per day?
+                            <br>
+                            <input type="radio" value="a" name="q11" id="q11">200
+                            <br>
+                            <input type="radio" value="b" name="q11" id="q11">2,000
+                            <br>
+                            <input type="radio" value="c" name="q11" id="q11">20,000
+                            <br>
+                            <input type="radio" value="d" name="q11" id="q11">200,000
+                        </p>
+                    </div>
+                    <div class="question" id="question12">
+                        <p>12. The waggle dance communicates:
+                            <br>
+                            <input type="radio" value="a" name="q12" id="q12">Danger
+                            <br>
+                            <input type="radio" value="b" name="q12" id="q12">Location of the queen
+                            <br>
+                            <input type="radio" value="c" name="q12" id="q12">Direction and distance to food
+                            <br>
+                            <input type="radio" value="d" name="q12" id="q12">Temperature of the hive
+                        </p>
+                        </p>
+                    </div>
+                    <!-- Timer Section -->
+                </form>
+            </div>
+          
+        </section>
+    
+ 
+    <footer>
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+   
+    <div class="pagination-arrows">
+      <button id="backBtn" title="Previous">&#8592; Back</button>
+      <button id="nextBtn" title="Next">Next &#8594;</button>
+      <button id="submit" title="submit" onclick="submitQuiz()">Submit</button>
+    </div>
+  </div>
+</footer>
+</main>
+
+    <script src="reading.js"></script>
+    
+    
+    <!-- Custom Alert Modal -->
+
+    <!-- Custom Alert Modal -->
+<div id="customAlert" class="modal">
+    <div class="modal-content">
+        <h2>⏰ Quiz Finished!</h2>
+        <p id="scoreText">Calculating your score...</p>
+        <button id="alertOkBtn">OK</button>
+    </div>
+</div>
+
+
+   
+
+</body>
+
+</html>

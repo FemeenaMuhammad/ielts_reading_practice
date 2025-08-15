@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz Result</h1>
+    </header>
+
+    <main>
+        <div id="scoreContainer">
+            <!-- Score will be displayed here -->
+        </div>
+
+        <div id="detailedAnswers">
+            <!-- User answers vs correct answers -->
+        </div>
+
+        <button id="homeBtn">Back to Home</button>
+    </main>
+
+    <script src="reading.js"></script>
+    <script>
+        window.onload = function() {
+            // Display Score
+            const savedAnswers = JSON.parse(localStorage.getItem("quizAnswers")) || {};
+            const totalQuestions = Object.keys(answerKey).length;
+            let score = 0;
+
+            const detailedDiv = document.getElementById("detailedAnswers");
+            detailedDiv.innerHTML = "<h2>Answers Review:</h2>";
+
+            for (let q in answerKey) {
+                const userAnswer = savedAnswers["q"+q] || "";
+                let correctAnswer = answerKey[q];
+
+                let correctText = Array.isArray(correctAnswer) ? correctAnswer.join(" / ") : correctAnswer;
+                let isCorrect = false;
+
+                if (typeof correctAnswer === "string") {
+                    isCorrect = userAnswer.toLowerCase() === correctAnswer.toLowerCase();
+                } else if (Array.isArray(correctAnswer)) {
+                    isCorrect = correctAnswer.some(ans => userAnswer.toLowerCase() === ans.toLowerCase());
+                }
+
+                if(isCorrect) score++;
+
+                detailedDiv.innerHTML += `
+                    <p>
+                        Q${q}: Your answer: <strong>${userAnswer || "Not Answered"}</strong> | 
+                        Correct: <strong>${correctText}</strong> 
+                        ${isCorrect ? "✅" : "❌"}
+                    </p>`;
+            }
+
+            document.getElementById("scoreContainer").innerHTML = `<h2>Your Total Score: ${score} / ${totalQuestions}</h2>`;
+
+            // Home button
+            const homeBtn = document.getElementById("homeBtn");
+            if(homeBtn){
+                homeBtn.addEventListener("click", () => {
+                    localStorage.removeItem("quizAnswers");
+                    localStorage.removeItem("quizSeconds");
+                    window.location.href = "index.html";
+                });
+            }
+        }
+    </script>
+</body>
+</html>

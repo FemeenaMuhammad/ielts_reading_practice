@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Reading Practice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <h1>IELTS Reading Practice</h1>
+        <p>Read the passage and answer the questions below.</p>
+
+        <div id="timer">00:00</div>
+    </header>
+
+    <main class="main-content">
+
+<section class="reading-container">
+    <div class="reading-passage">
+        <h2>The Rise of Urban Public Parks</h2>
+        <p>During the 19th century, the rapid expansion of cities due to industrialization created densely populated
+            neighborhoods with poor air quality, limited green space, and high rates of disease. Urban planners and
+            reformers began advocating for public parks as a solution to the physical and mental health problems of city
+            dwellers. These parks were intended to provide recreational space, promote social cohesion, and offer a
+            respite from industrial environments.
+        </p>
+        <p>The first public parks, such as Birkenhead Park in England, became models for urban landscapes worldwide.
+            Parks were carefully designed to include walking paths, lakes, gardens, and playgrounds, combining
+            naturalistic elements with architectural structures. Many were funded by local governments or philanthropic
+            donations, reflecting both civic pride and social responsibility.
+        </p>
+        <p>In addition to their health benefits, public parks became sites for cultural events, political gatherings,
+            and public demonstrations. They played a vital role in fostering democratic ideals by providing spaces
+            accessible to people of all social classes. Over time, cities across Europe, North America, and Asia adopted
+            similar park systems, demonstrating the global influence of the urban park movement.
+        </p>By the 20th century, urban parks had evolved to meet modern recreational demands, including sports
+        facilities, picnic areas, and organized cultural activities. Despite challenges such as urban development
+        pressures and maintenance costs, public parks continue to serve as essential communal spaces, promoting
+        well-being and social cohesion.
+        </p>
+        <!-- More passage text -->
+    </div>
+    <div class="questions-container">
+        <form id="quizForm2" action="submit_page.php" method="POST">
+            <!-- New questions here -->
+            <h3>Questions 13–16:</h3>
+            <h4>Choose the correct heading for each paragraph:</h4>
+            <p>
+            <ol type="A">
+                <li>Evolution of park facilities over time</li>
+                <li>Health and social reasons for urban parks</li>
+                <li>Funding and design of early parks</li>
+                <li>Parks as centers for cultural and political activities</li>
+                </li>
+            </ol>
+            </p>
+            <div class="question">
+
+                <p>13. Paragraph 1: <input type="text" value="13" name="q13" size="15" id="t6"></p>
+                <br>
+                <p>14. Paragraph 2: <input type="text" value="14" name="q14" size="15" id="t7"></p>
+                <br>
+                <p>15. Paragraph 3: <input type="text" value="15" name="q15" size="15" id="t8"></p>
+                <br>
+                <p>16. Paragraph 4: <input type="text" value="16" name="q16" size="15" id="t9"></p>
+
+            </div>
+
+            <h3>Questions 17–20:</h3>
+            <h4>True / False / Not Given</h4>
+            <div class="question" id="question17">
+                <p>17.	Industrial cities in the 19th century had limited green space.
+                    <br>
+                    <input type="radio" value="True" name="q17" id="True">True
+                    <br>
+                    <input type="radio" value="False" name="q17" id="False">False
+                    <br>
+                    <input type="radio" value="Not Given" name="q17" id="NotGiven">Not Given
+                </p>
+            </div>
+            <div class="question" id="question18">
+                <p>18. Birkenhead Park was the only park built in England.
+                    <br>
+                    <input type="radio" value="True" name="q18" id="True">True
+                    <br>
+                    <input type="radio" value="False" name="q18" id="False">False
+                    <br>
+                    <input type="radio" value="Not Given" name="q18" id="NotGiven">Not Given
+                </p>
+            </div>
+            <div class="question" id="question19">
+                <p>19. Parks were only intended for the wealthy classes.
+                    <br>
+                    <input type="radio" value="True" name="q19" id="True">True
+                    <br>
+                    <input type="radio" value="False" name="q19" id="False">False
+                    <br>
+                    <input type="radio" value="Not Given" name="q19" id="NotGiven">Not Given
+                </p>
+            </div>
+            <div class="question" id="question20">
+                <p>20.	Urban parks today include organized cultural activities.
+                    <br>
+                    <input type="radio" value="True" name="q20" id="True">True
+                    <br>
+                    <input type="radio" value="False" name="q20" id="False">False
+                    <br>
+                    <input type="radio" value="Not Given" name="q20" id="NotGiven">Not Given
+                </p>
+
+            <!-- ...more questions... -->
+        </form>
+    </div>
+   
+</section>
+<footer>
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+   
+    <div class="pagination-arrows">
+      <button id="backBtn" title="Previous">&#8592; Back</button>
+      <button id="nextBtn" title="Next">Next &#8594;</button>
+      <button id="submit" title="submit" onclick="submitQuiz()">Submit</button>
+    </div>
+  </div>
+</footer>
+</section>
+</main>  <script src="reading.js"></script>
+    
+    
+    <!-- Custom Alert Modal -->
+
+
+
+    <div id="customAlert" class="modal">
+        <div class="modal-content">
+            <h2>⏰ Time's Up!</h2>
+            <p>Your time is over. Answers will be submitted automatically.</p>
+            <button id="alertOkBtn">OK</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
